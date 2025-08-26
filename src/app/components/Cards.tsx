@@ -7,7 +7,7 @@ export default function Cards() {
             <h1 className="cards-title">BOLOS DE POTE </h1>
             <main className="cards-container">
                 {boloDePote.map((product, index) => (
-                    <div key={index}>
+                    <div key={index} className="card">
                         <div className="card-image-wrapper">
                             <img className="card-image" src={product.image} alt={product.title} />
                         </div>
