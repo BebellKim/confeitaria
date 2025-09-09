@@ -5,23 +5,27 @@ export const boloDePote = [
         description: "Massa branca, recheio de ninho com pedaços de morango!",
         price: "R$ 10,00",
         image: "bolo1.png",
+        like:20
     },
     {
         title: "Brigadeiro",
         description: "Massa preta, recheio de brigadeiro!",
         price: "R$ 10,00",
         image: "bolo2.png",
+        like:50
     },
     {
         title: "Paçoquinha",
         description: "Massa branca, recheio de paçoquinha com pedaços!",
         price: "R$ 10,00",
         image: "bolo3.png",
+        like:10
     },
     {
         title: "Ninho com Nutella",
         description: "Massa branca, recheio de ninho com nutella!",
         price: "R$ 10,00",
         image: "bolo4.png",
+        like:70
     }
 ]
